@@ -1,0 +1,19 @@
+.section-header{
+color:white;
+background-color:blue;
+}
+
+.submit{
+text-align:center;
+}
+
+h1{
+text-align:center;
+}
+.container{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+
